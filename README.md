@@ -1,12 +1,31 @@
-# React + Vite
+# 📘 Dictionary Search App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **React + Vite** web application that allows users to search for word meanings instantly using an online dictionary API.  
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 [Dictionary Search App](https://Dharmendra7878.github.io/Dictionary_search)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
+- 🔎 Search for any English word  
+- 📖 Instant definitions from a dictionary API  
+- 🎨 Clean and responsive UI (desktop + mobile friendly)  
+- ⚡ Fast performance powered by **Vite + React**  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+- **React.js** (Frontend framework)  
+- **Vite** (Build tool for fast development)  
+- **Dictionary API** (for word meanings)  
+- **GitHub Pages** (deployment)  
+
+---
+
+## 📂 Project Setup
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Dharmendra7878/Dictionary_search.git
+cd Dictionary_search
